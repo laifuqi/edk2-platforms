@@ -114,7 +114,6 @@
   #
   gPlatformArmTokenSpaceGuid.PcdTpmNvMemoryBase|0x0bf80000
 !endif
->>>>>>> 0aa17f9cbdce (Platform/ARM/JunoPkg: add fTPM for StandaloneMm)
 
 ###################################################################################################
 #
